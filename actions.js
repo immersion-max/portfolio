@@ -1,9 +1,7 @@
 // actions.js
 
 //dynamically add skills
-const skills = [  "HTML", "CSS", "JavaScript", "Python", "Github", "Github Desktop", "Bootstrap", "PyGame",
-                "React", "Node.js", "Express", "MySQL", "MATLAB", "Java", "Data Structures",
-                "Azure", "Bitvise", "Ubuntu","Socket.io", "Microsoft Office", "Vite", "Object Oriented Programming" ];
+const skills = [  "JS-Based Full Stack", "MySQL", "PyTorch-Based Machine Learning", "Github", "MATLAB", "Linux"];
 
 document.getElementById('skills-tools-list').innerHTML = skills.map(skill => `<div class="skill">${skill}</div>`).join('');
 
@@ -11,16 +9,34 @@ document.getElementById('skills-tools-list').innerHTML = skills.map(skill => `<d
 //dynamically add work experience
 const jobs = [
     {
-        title: "Intro to Computer Science Teaching Assistant",
+        title: "Intro to Computer Science TA",
         dates: "Fall 2025",
         description:    `As one of two TAs in lab sessions, I assisted 10 students with their Python based work in Jupyter labs. 
                         I used communication and analytical skills to explain theory, debug code, and provide feedback on readable syntax.`
     },
     {
-        title: "Web Dev & Tech Teaching Assistant",
-        dates: "Spring 2026 - Present",
-        description:    `Holds out-of-class instruction sessions to assist 13 students with coursework in HTML, CSS, JavaScript,
+        title: "Web Dev & Tech TA",
+        dates: "Spring 2026",
+        description:    `Held out-of-class instruction sessions to assist 13 students with coursework in HTML, CSS, JavaScript,
                          Ruby on Rails, and Bootstrap.`
+    },
+    {
+        title: "SSRI Researcher",
+        dates: "Summer 2026",
+        description:    `Explored the state-of-the-art in instrumental sound 
+                        analysis, synthesis, and information retrieval
+                        summarizing progress discussing new directions 
+                        in twice-weekly research group meeting. Culminated at
+                        a research symposium where results were presented 
+                        with a poster.`,
+    },
+    {
+        title: "Frontiers in Computer Science TA",
+        dates: "Fall 2026 - Present",
+        description:    `Holds twice-weekly out-of-class instruction sessions 
+                        to assist 9 students with coursework in computer 
+                        hardware, full-stack development, computer networks, 
+                        internet structure, and cryptography.`
     }
     
 ];

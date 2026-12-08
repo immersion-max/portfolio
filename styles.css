@@ -11,6 +11,11 @@
 
 body {
     font-family: "Times New Roman", Times, serif;
+    font-size: 1.2rem;
+}
+
+.p {
+    font-size: 1.2rem;
 }
 
 .background-colored {
@@ -58,7 +63,7 @@ body {
     align-items: center;
     /*padding: 2vh 2vw;*/
     gap: 4vw;
-    font-size: 3vh;
+    font-size: 1.2rem;
     height: 10vh;
 }
 
@@ -110,7 +115,7 @@ this allows justifycontent and alignitems to work within this container */
 .accordion-body {
     background-color: var(--sand);
     color: var(--deep-purple);
-    font-size: 2.5vh;
+    font-size: 1.2rem;
 }
 
 /* 2. Target the specific Bootstrap selectors that force rounding */
@@ -119,7 +124,7 @@ this allows justifycontent and alignitems to work within this container */
 .accordion-item:last-of-type .accordion-button.collapsed {
     background-color: var(--ocean-blue);
     color: var(--sand);
-    font-size: 3vh;
+    font-size: 1.2rem;
     border-radius: 0 !important; /* !important ensures we override Bootstrap's internal logic */
 }
 
@@ -151,7 +156,7 @@ this allows justifycontent and alignitems to work within this container */
 .card-body {
     background-color: var(--ocean-blue);
     color: var(--sand);
-    font-size: 2.5vh;
+    font-size: 1.2rem;
 }
 
 /* Skills Section Styles */
@@ -170,7 +175,7 @@ this allows justifycontent and alignitems to work within this container */
     background-color: var(--ocean-blue);
     color: var(--sand);
     padding: 1vh 1vw;
-    font-size: 2.5vh;
+    font-size: 1.2rem;
 }
 
 
@@ -178,7 +183,7 @@ this allows justifycontent and alignitems to work within this container */
 a {
     text-decoration: none;
     color: var(--sand);
-    font-size: 3vh;
+    font-size: 1.2rem;
     margin: 2vh 0;
     transition: 0.2s;
 }
@@ -196,6 +201,10 @@ hr {
 }
 
 @media (max-width: 900px) {
+    body {
+        font-size: 1rem;
+    }
+
     .sidenav {
         width: 100%;
         height: auto;
@@ -271,14 +280,14 @@ hr {
     }
 
     .section-container p {
-        font-size: 1.05rem;
+        font-size: 1rem;
         line-height: 1.55;
     }
 
     .accordion-button,
     .accordion-item:first-of-type .accordion-button,
     .accordion-item:last-of-type .accordion-button.collapsed {
-        font-size: 1.1rem;
+        font-size: 1rem;
     }
 
     .accordion-body,
@@ -312,7 +321,7 @@ hr {
     }
 
     .sidenav-elements a {
-        font-size: 0.9rem;
+        font-size: 1rem;
     }
 
     .background-colored {
