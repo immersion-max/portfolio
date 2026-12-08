@@ -194,3 +194,148 @@ hr {
     border: none;
     background-color: var(--sand);
 }
+
+@media (max-width: 900px) {
+    .sidenav {
+        width: 100%;
+        height: auto;
+        background-color: var(--rich-red);
+    }
+
+    .sidenav-elements {
+        min-height: 3.5rem;
+        height: auto;
+        flex-direction: row;
+        justify-content: space-evenly;
+        gap: 0.5rem;
+        padding: 0 0.75rem;
+    }
+
+    .sidenav-elements hr {
+        display: none;
+    }
+
+    .sidenav-elements a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        margin: 0;
+        font-size: 1rem;
+        white-space: nowrap;
+    }
+
+    .background-colored {
+        margin: 0 6vw;
+        padding: 0 4vw;
+    }
+
+    .page-title {
+        height: auto;
+        min-height: 30vh;
+        padding: 5rem 1rem 0.5rem;
+        font-size: clamp(3rem, 7vw, 4.5rem);
+        text-align: center;
+    }
+
+    .headshot-container {
+        height: auto;
+        padding: 1rem 0;
+    }
+
+    .circle-image {
+        width: clamp(9rem, 28vw, 13rem);
+        height: clamp(9rem, 28vw, 13rem);
+    }
+
+    .links-container {
+        height: auto;
+        min-height: 4rem;
+        flex-wrap: wrap;
+        gap: 0.3rem 1.5rem;
+        padding: 0.5rem 0 1rem;
+        font-size: 1rem;
+    }
+
+    .links-container a {
+        margin: 0.35rem 0;
+        font-size: 1rem;
+        color: var(--deep-purple);
+    }
+
+    .section-spacer {
+        height: 3rem;
+    }
+
+    .section-container h2 {
+        font-size: 1.6rem;
+    }
+
+    .section-container p {
+        font-size: 1.05rem;
+        line-height: 1.55;
+    }
+
+    .accordion-button,
+    .accordion-item:first-of-type .accordion-button,
+    .accordion-item:last-of-type .accordion-button.collapsed {
+        font-size: 1.1rem;
+    }
+
+    .accordion-body,
+    .card-body {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .skills-container {
+        gap: 0.5rem;
+    }
+
+    .skill {
+        padding: 0.5rem 0.75rem;
+        font-size: 1rem;
+    }
+
+    [id] {
+        scroll-margin-top: 4.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .sidenav-elements {
+        gap: 0.25rem;
+        padding: 0 0.5rem;
+    }
+
+    .sidenav-elements a {
+        font-size: 0.9rem;
+    }
+
+    .background-colored {
+        margin: 0;
+        padding: 0 1rem;
+    }
+
+    .page-title {
+        min-height: 25vh;
+        padding-top: 5rem;
+        font-size: clamp(2.5rem, 11vw, 3.5rem);
+    }
+
+    .links-container {
+        gap: 0.25rem 1rem;
+    }
+
+    .work-container {
+        gap: 1rem;
+    }
+
+    .work-container .card {
+        width: 100% !important;
+        max-width: 100%;
+    }
+}
